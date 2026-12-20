@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Uygulama Adı -->
+    <string name="app_name">Kitap Takip Sistemi</string>
+    <string name="app_subtitle">Kişisel Okuma Günlüğünüz</string>
+
+    <!-- Ana Sayfa -->
+    <string name="total_books_label">Toplam Kitap</string>
+    <string name="completed_books_label">Okunan Kitap</string>
+    <string name="reading_books_label">Okunmakta Olan</string>
+    <string name="btn_view_books">Kitaplarımı Gör</string>
+    <string name="btn_add_book">Kitap Ekle</string>
+
+    <!-- Kitap Ekleme Ekranı -->
+    <string name="title_add_book">Kitap Ekle</string>
+    <string name="hint_book_title">Kitap Adı</string>
+    <string name="hint_author_name">Yazar Adı</string>
+    <string name="hint_total_pages">Toplam Sayfa Sayısı</string>
+    <string name="hint_read_pages">Okunan Sayfa Sayısı</string>
+    <string name="label_reading_status">Okuma Durumu</string>
+    <string name="btn_save_book">Kitabı Kaydet</string>
+
+    <!-- Okuma Durumları -->
+    <string name="status_to_read">Okunacak</string>
+    <string name="status_reading">Okunuyor</string>
+    <string name="status_completed">Okundu</string>
+
+    <!-- Doğrulama ve Bilgi Mesajları -->
+    <string name="error_empty_title">Lütfen kitap adını girin.</string>
+    <string name="error_empty_author">Lütfen yazar adını girin.</string>
+    <string name="error_empty_total_pages">Lütfen toplam sayfa sayısını girin.</string>
+    <string name="error_empty_read_pages">Lütfen okunan sayfa sayısını girin.</string>
+    <string name="error_invalid_total_pages">Toplam sayfa sayısı 0\'dan büyük olmalıdır.</string>
+    <string name="error_negative_pages">Sayfa sayısı negatif olamaz.</string>
+    <string name="error_read_exceeds_total">Okunan sayfa sayısı toplam sayfa sayısını geçemez.</string>
+    <string name="msg_book_saved">Kitap başarıyla kaydedildi.</string>
+    <string name="msg_pages_updated">Okunan sayfa sayısı güncellendi.</string>
+    <string name="msg_status_updated">Okuma durumu güncellendi.</string>
+    <string name="msg_book_deleted">Kitap silindi.</string>
+    <string name="msg_book_not_found">Kitap bulunamadı.</string>
+
+    <!-- Kitap Listesi Ekranı -->
+    <string name="title_book_list">Kitaplarım</string>
+    <string name="empty_book_list_title">Henüz kitap eklemediniz</string>
+    <string name="empty_book_list_subtitle">Yeni kitap ekleyerek okuma yolculuğunuzu takip etmeye başlayın.</string>
+    <string name="pages_format">%1$d / %2$d sayfa</string>
+    <string name="progress_percent_format">%%%1$d</string>
+
+    <!-- Kitap Detay Ekranı -->
+    <string name="title_book_detail">Kitap Detayı</string>
+    <string name="label_reading_progress">Okuma İlerlemesi</string>
+    <string name="label_read_pages">Okunan Sayfa</string>
+    <string name="label_total_pages">Toplam Sayfa</string>
+    <string name="hint_new_read_pages">Yeni Okunan Sayfa Sayısı</string>
+    <string name="btn_update_pages">Sayfayı Güncelle</string>
+    <string name="note_completed_sync">Okundu seçildiğinde okunan sayfa sayısı toplam sayfa sayısına eşitlenir.</string>
+    <string name="btn_delete_book">Kitabı Sil</string>
+
+    <!-- Silme Onay Penceresi -->
+    <string name="dialog_delete_title">Kitabı Sil</string>
+    <string name="dialog_delete_message">\"%1$s\" adlı kitabı silmek istediğinizden emin misiniz?</string>
+    <string name="dialog_confirm_delete">Evet, Sil</string>
+    <string name="dialog_cancel">İptal</string>
+
+    <!-- Erişilebilirlik -->
+    <string name="cd_back">Geri</string>
+    <string name="cd_delete_book">Kitabı Sil</string>
+    <string name="cd_book_icon">Kitap ikonu</string>
+</resources>

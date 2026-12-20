@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.KitapTakipSistemi">
+
+        <!-- 1. Ana Sayfa (Uygulama açılış ekranı) -->
+        <activity
+            android:name=".activity.MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- 2. Kitap Ekleme Ekranı -->
+        <activity
+            android:name=".activity.AddBookActivity"
+            android:exported="false"
+            android:parentActivityName=".activity.MainActivity" />
+
+        <!-- 3. Kitap Listesi Ekranı -->
+        <activity
+            android:name=".activity.BookListActivity"
+            android:exported="false"
+            android:parentActivityName=".activity.MainActivity" />
+
+        <!-- 4. Kitap Detay ve Sayfa Takip Ekranı -->
+        <activity
+            android:name=".activity.BookDetailActivity"
+            android:exported="false"
+            android:parentActivityName=".activity.BookListActivity" />
+
+    </application>
+
+</manifest>

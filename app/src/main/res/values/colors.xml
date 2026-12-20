@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Kitap temasına uygun sıcak renk paleti: Krem, Bej, Kahverengi, Koyu Yeşil -->
+    <color name="cream_background">#FAF6F0</color>
+    <color name="beige_surface">#EFE7DA</color>
+    <color name="beige_border">#DDD0BC</color>
+    <color name="card_surface">#FFFDF9</color>
+
+    <color name="brown_dark">#3E2723</color>
+    <color name="brown_primary">#6D4C41</color>
+    <color name="brown_light">#8D6E63</color>
+
+    <color name="dark_green">#2E5339</color>
+    <color name="dark_green_deep">#1F3B27</color>
+    <color name="dark_green_soft">#E1ECE4</color>
+
+    <!-- Okuma durumları için etiket renkleri -->
+    <color name="status_to_read_bg">#ECE3D5</color>
+    <color name="status_to_read_text">#5D4037</color>
+
+    <color name="status_reading_bg">#F5E4C8</color>
+    <color name="status_reading_text">#8B5A2B</color>
+
+    <color name="status_completed_bg">#DCECE0</color>
+    <color name="status_completed_text">#23452D</color>
+
+    <!-- Silme butonu için uyumlu mat kırmızı tonları -->
+    <color name="danger_red">#A63A3A</color>
+    <color name="danger_red_soft">#F7E6E6</color>
+
+    <color name="white">#FFFFFF</color>
+</resources>

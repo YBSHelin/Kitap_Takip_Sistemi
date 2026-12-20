@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cream_background"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <!-- Üst Çubuk -->
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbarAddBook"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/dark_green"
+        app:navigationContentDescription="@string/cd_back"
+        app:navigationIcon="@drawable/ic_arrow_back"
+        app:title="@string/title_add_book"
+        app:titleTextColor="@color/white" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardBackgroundColor="@color/card_surface"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="2dp"
+                app:strokeColor="@color/beige_border"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <!-- Kitap Adı -->
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/tilBookTitle"
+                        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="14dp"
+                        android:hint="@string/hint_book_title"
+                        app:boxBackgroundColor="@color/cream_background"
+                        app:boxCornerRadiusBottomEnd="12dp"
+                        app:boxCornerRadiusBottomStart="12dp"
+                        app:boxCornerRadiusTopEnd="12dp"
+                        app:boxCornerRadiusTopStart="12dp"
+                        app:boxStrokeColor="@color/dark_green">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/etBookTitle"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:inputType="textCapWords"
+                            android:maxLines="1"
+                            android:textColor="@color/brown_dark" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <!-- Yazar Adı -->
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/tilAuthorName"
+                        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="14dp"
+                        android:hint="@string/hint_author_name"
+                        app:boxBackgroundColor="@color/cream_background"
+                        app:boxCornerRadiusBottomEnd="12dp"
+                        app:boxCornerRadiusBottomStart="12dp"
+                        app:boxCornerRadiusTopEnd="12dp"
+                        app:boxCornerRadiusTopStart="12dp"
+                        app:boxStrokeColor="@color/dark_green">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/etAuthorName"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:inputType="textCapWords"
+                            android:maxLines="1"
+                            android:textColor="@color/brown_dark" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <!-- Toplam Sayfa Sayısı -->
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/tilTotalPages"
+                        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="14dp"
+                        android:hint="@string/hint_total_pages"
+                        app:boxBackgroundColor="@color/cream_background"
+                        app:boxCornerRadiusBottomEnd="12dp"
+                        app:boxCornerRadiusBottomStart="12dp"
+                        app:boxCornerRadiusTopEnd="12dp"
+                        app:boxCornerRadiusTopStart="12dp"
+                        app:boxStrokeColor="@color/dark_green">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/etTotalPages"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:inputType="numberSigned"
+                            android:maxLines="1"
+                            android:textColor="@color/brown_dark" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <!-- Okunan Sayfa Sayısı -->
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/tilReadPages"
+                        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="18dp"
+                        android:hint="@string/hint_read_pages"
+                        app:boxBackgroundColor="@color/cream_background"
+                        app:boxCornerRadiusBottomEnd="12dp"
+                        app:boxCornerRadiusBottomStart="12dp"
+                        app:boxCornerRadiusTopEnd="12dp"
+                        app:boxCornerRadiusTopStart="12dp"
+                        app:boxStrokeColor="@color/dark_green">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/etReadPages"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:inputType="numberSigned"
+                            android:maxLines="1"
+                            android:text="0"
+                            android:textColor="@color/brown_dark" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <!-- Okuma Durumu Seçimi -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="8dp"
+                        android:text="@string/label_reading_status"
+                        android:textColor="@color/brown_dark"
+                        android:textSize="15sp"
+                        android:textStyle="bold" />
+
+                    <RadioGroup
+                        android:id="@+id/rgReadingStatus"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="8dp"
+                        android:orientation="vertical">
+
+                        <RadioButton
+                            android:id="@+id/rbToRead"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:checked="true"
+                            android:text="@string/status_to_read"
+                            android:textColor="@color/brown_dark"
+                            android:textSize="15sp"
+                            app:buttonTint="@color/dark_green" />
+
+                        <RadioButton
+                            android:id="@+id/rbReading"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/status_reading"
+                            android:textColor="@color/brown_dark"
+                            android:textSize="15sp"
+                            app:buttonTint="@color/dark_green" />
+
+                        <RadioButton
+                            android:id="@+id/rbCompleted"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/status_completed"
+                            android:textColor="@color/brown_dark"
+                            android:textSize="15sp"
+                            app:buttonTint="@color/dark_green" />
+                    </RadioGroup>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="20dp"
+                        android:text="@string/note_completed_sync"
+                        android:textColor="@color/brown_light"
+                        android:textSize="12sp" />
+
+                    <!-- Kitabı Kaydet Butonu -->
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnSaveBook"
+                        android:layout_width="match_parent"
+                        android:layout_height="56dp"
+                        android:text="@string/btn_save_book"
+                        android:textColor="@color/white"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        app:backgroundTint="@color/dark_green"
+                        app:cornerRadius="14dp" />
+
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
